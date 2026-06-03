@@ -1,0 +1,91 @@
+/* Custom styles beyond Tailwind */
+
+:root {
+  --arul-teal: #185958;
+  --arul-teal-light: #E0F2F1;
+}
+
+body {
+  font-feature-settings: "cv11", "ss01";
+}
+
+/* Smooth scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+/* Slider styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #E5E7EB;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--arul-teal);
+  cursor: pointer;
+  border: 3px solid white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  transition: transform 0.1s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--arul-teal);
+  cursor: pointer;
+  border: 3px solid white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+
+/* Subtle row hover */
+.row-hover:hover {
+  background-color: #F9FAFB;
+}
+
+/* Card lift */
+.card {
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.card-lift:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Engagement chip colors */
+.eng-5 { background: #A5D6A7; color: #1B5E20; }
+.eng-4 { background: #C8E6C9; color: #2E7D32; }
+.eng-3 { background: #FFF59D; color: #6D4C00; }
+.eng-2 { background: #FFCC80; color: #6D3500; }
+.eng-1 { background: #EF9A9A; color: #7F0000; }
+
+/* Tier colors */
+.tier-1 { background: #185958; color: white; }
+.tier-2 { background: #4DB6AC; color: white; }
+.tier-3 { background: #B2DFDB; color: #185958; }
+
+/* Loading spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* Print styles */
+@media print {
+  .no-print { display: none !important; }
+}

@@ -1,0 +1,16 @@
+# Cloudflare Pages headers config
+# Disable caching of JS/HTML so refresh-agent updates show immediately on next page load.
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/index.html
+  Cache-Control: no-store, must-revalidate
+
+/src/*
+  Cache-Control: no-store, must-revalidate
+
+/*.css
+  Cache-Control: public, max-age=3600
