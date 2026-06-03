@@ -27,3 +27,9 @@ node_modules/
 
 # Local data sidecars (if you add JSON sidecars later)
 src/data.local.json
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
